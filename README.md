@@ -1,7 +1,7 @@
 # AKAI EIE Pro on Linux
 
-A Linux driver for the AKAI Professional EIE Pro USB audio and MIDI
-interface (USB `09e8:0010`):
+A Linux driver for the AKAI EIE Pro USB audio and MIDI interface
+(USB `09e8:0010`):
 
 - **Audio:** 4 inputs and 4 outputs, 24 bit, at 44.1, 48, 88.2 and 96 kHz.
 - **MIDI:** the MIDI IN and MIDI OUT ports.
